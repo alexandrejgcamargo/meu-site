@@ -6,7 +6,7 @@
 <title>Casa inexistente — Alexandre Camargo</title>
 <meta name="robots" content="noindex" />
 <meta name="theme-color" content="#1F3D2B" />
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOSIgZmlsbD0iIzhCMkUyRSIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjE2IiBmaWxsPSIjRjNFOUQyIiBzdHJva2U9IiNDOTlBMkUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIzOC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzhCMkUyRSI+QUM8L3RleHQ+PC9zdmc+" />
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTcgMS41bDQgNS41LTQgNS41LTQtNS41eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzk5QTJFIiBzdHJva2Utd2lkdGg9Ii45IiBvcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI3IiBjeT0iNyIgcj0iMS4xIiBmaWxsPSIjQzk5QTJFIiBvcGFjaXR5PSIuODUiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjkiIGZpbGw9IiM4QjJFMkUiLz48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iNTQiIGhlaWdodD0iNTQiIHJ4PSI1IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9IiNDOTlBMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTkiIGZpbGw9IiNGM0U5RDIiIHN0cm9rZT0iI0M5OUEyRSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxNS42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4QjJFMkUiIHN0cm9rZS13aWR0aD0iLjgiIG9wYWNpdHk9Ii41NSIvPjx0ZXh0IHg9IjMyIiB5PSIzOC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNSIgbGV0dGVyLXNwYWNpbmc9Ii0uNCIgZmlsbD0iIzhCMkUyRSI+QUM8L3RleHQ+PC9zdmc+" />
 <style>
   @font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url(/fontes/libre-baskerville-latin-400-normal.woff2) format('woff2')}
   @font-face{font-family:'Libre Baskerville';font-style:italic;font-weight:400;font-display:swap;src:url(/fontes/libre-baskerville-latin-400-italic.woff2) format('woff2')}
@@ -20,11 +20,14 @@
     display:grid;place-items:center;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));line-height:1.55}
   .carta{position:relative;width:min(100%,520px);background:var(--parch);color:var(--ink);border:2px solid var(--ink);border-radius:8px;
     box-shadow:8px 10px 0 rgba(0,0,0,.35);overflow:hidden}
-  .carta::after{content:"";position:absolute;inset:12px;border:1px solid var(--gold);border-radius:3px;pointer-events:none}
+  .carta::after{content:"";position:absolute;inset:12px;top:56px;border:1px solid var(--gold);border-top:0;border-radius:0 0 3px 3px;pointer-events:none}
   .band{display:flex;justify-content:space-between;align-items:center;background:var(--bordo);color:var(--parch);border-bottom:2px solid var(--ink);
     padding:12px 22px;font-family:var(--mono);font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
   .in{padding:26px 26px 30px}
   .dado{display:block;width:96px;height:auto;margin:0 auto 14px}
+  .dado[hidden]{display:none}
+  .peao{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);display:block;width:min(100%,300px);height:auto;margin:-6px auto 10px;filter:drop-shadow(0 6px 8px rgba(26,26,26,.18))}
+  @media (prefers-reduced-motion:no-preference){ .peao{animation:tomba .9s cubic-bezier(.3,1.4,.5,1) both} @keyframes tomba{from{transform:translateY(-14px) rotate(-6deg);opacity:0}to{transform:none;opacity:1}} }
   h1{font-size:clamp(1.5rem,5vw,2rem);margin:0 0 8px;line-height:1.2}
   h1 i{color:var(--bordo)}
   p{margin:0 0 10px;font-size:1rem;color:#3A352D}
@@ -38,6 +41,11 @@
   .sec{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}
   .sec:hover,.sec:focus-visible{background:rgba(201,154,46,.18)}
   @media (prefers-reduced-motion:no-preference){ .dado{animation:bob 2.8s ease-in-out infinite} @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}} }
+  body{gap:20px;align-content:center}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:url(/arte/feltro.webp);background-size:512px;mix-blend-mode:overlay;opacity:.42}
+  main,.selo{position:relative}
+  .selo{display:block;width:44px;height:44px;opacity:.9}
+  .selo:focus-visible{outline:3px solid var(--gold-2);outline-offset:4px;border-radius:50%}
   @media (forced-colors:active){ .carta,.cta{forced-color-adjust:auto} }
 </style>
 </head>
@@ -45,7 +53,8 @@
   <main class="carta" aria-labelledby="t">
     <div class="band"><span>Carta de azar</span><span>Erro 404</span></div>
     <div class="in">
-      <svg class="dado" viewBox="-60 -70 120 140" aria-hidden="true">
+      <img class="peao" src="/arte/peao-caido.webp" alt="" width="520" height="358" decoding="async" onerror="this.remove();document.querySelector('.dado').hidden=false">
+      <svg class="dado" hidden viewBox="-60 -70 120 140" aria-hidden="true">
         <ellipse cx="3" cy="62" rx="48" ry="9" fill="rgba(0,0,0,.18)"/>
         <g>
           <path d="M0,-54.4 L47,-27.2 L0,0 L-47,-27.2 Z" fill="#FBF4E4" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
@@ -67,8 +76,9 @@
       </div>
     </div>
   </main>
+  <a class="selo" href="/" aria-label="Alexandre Camargo — voltar ao início"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F3E9D2" stroke="#C99A2E" stroke-width="3"/><circle cx="32" cy="32" r="25" fill="none" stroke="#8B2E2E" stroke-width="1" opacity=".55"/><text x="32" y="40" text-anchor="middle" font-family="'Libre Baskerville',Georgia,serif" font-weight="700" font-size="21" letter-spacing="-.5" fill="#8B2E2E">AC</text></svg></a>
   <script>
-    try{ var e=document.getElementById('end'); if(location.pathname && location.pathname!=='/') e.textContent='Endereço pedido: '+location.pathname; }catch(x){}
+    try{ var e=document.getElementById('end'); if(location.pathname && location.pathname!=='/' && !/404\.html$/.test(location.pathname)) e.textContent='Endereço pedido: '+location.pathname; }catch(x){}
   </script>
 </body>
 </html>
