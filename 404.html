@@ -8,10 +8,10 @@
 <meta name="theme-color" content="#1F3D2B" />
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTcgMS41bDQgNS41LTQgNS41LTQtNS41eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzk5QTJFIiBzdHJva2Utd2lkdGg9Ii45IiBvcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI3IiBjeT0iNyIgcj0iMS4xIiBmaWxsPSIjQzk5QTJFIiBvcGFjaXR5PSIuODUiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjkiIGZpbGw9IiM4QjJFMkUiLz48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iNTQiIGhlaWdodD0iNTQiIHJ4PSI1IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9IiNDOTlBMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTkiIGZpbGw9IiNGM0U5RDIiIHN0cm9rZT0iI0M5OUEyRSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxNS42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4QjJFMkUiIHN0cm9rZS13aWR0aD0iLjgiIG9wYWNpdHk9Ii41NSIvPjx0ZXh0IHg9IjMyIiB5PSIzOC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNSIgbGV0dGVyLXNwYWNpbmc9Ii0uNCIgZmlsbD0iIzhCMkUyRSI+QUM8L3RleHQ+PC9zdmc+" />
 <style>
-  @font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url(/fontes/libre-baskerville-latin-400-normal.woff2) format('woff2')}
-  @font-face{font-family:'Libre Baskerville';font-style:italic;font-weight:400;font-display:swap;src:url(/fontes/libre-baskerville-latin-400-italic.woff2) format('woff2')}
-  @font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:700;font-display:swap;src:url(/fontes/libre-baskerville-latin-700-normal.woff2) format('woff2')}
-  @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url(/fontes/jetbrains-mono-latin-700-normal.woff2) format('woff2')}
+  @font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url(/libre-baskerville-latin-400-normal.woff2) format('woff2')}
+  @font-face{font-family:'Libre Baskerville';font-style:italic;font-weight:400;font-display:swap;src:url(/libre-baskerville-latin-400-italic.woff2) format('woff2')}
+  @font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:700;font-display:swap;src:url(/libre-baskerville-latin-700-normal.woff2) format('woff2')}
+  @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url(/jetbrains-mono-latin-700-normal.woff2) format('woff2')}
   :root{--felt:#1F3D2B;--felt-2:#16301F;--parch:#F3E9D2;--parch-2:#FBF4E4;--ink:#1A1A1A;--bordo:#8B2E2E;--gold:#C99A2E;--gold-2:#E2B94E;--muted:#6B6257;
     --disp:'Libre Baskerville',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
   *{box-sizing:border-box}
@@ -42,7 +42,7 @@
   .sec:hover,.sec:focus-visible{background:rgba(201,154,46,.18)}
   @media (prefers-reduced-motion:no-preference){ .dado{animation:bob 2.8s ease-in-out infinite} @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}} }
   body{gap:20px;align-content:center}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:url(/arte/feltro.webp);background-size:512px;mix-blend-mode:overlay;opacity:.42}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:url(/feltro.webp);background-size:512px;mix-blend-mode:overlay;opacity:.42}
   main,.selo{position:relative}
   .selo{display:block;width:44px;height:44px;opacity:.9}
   .selo:focus-visible{outline:3px solid var(--gold-2);outline-offset:4px;border-radius:50%}
@@ -53,7 +53,7 @@
   <main class="carta" aria-labelledby="t">
     <div class="band"><span>Carta de azar</span><span>Erro 404</span></div>
     <div class="in">
-      <img class="peao" src="/arte/peao-caido.webp" alt="" width="520" height="358" decoding="async" onerror="this.remove();document.querySelector('.dado').hidden=false">
+      <img class="peao" src="/peao-caido.webp" alt="" width="520" height="358" decoding="async" onerror="this.remove();document.querySelector('.dado').hidden=false">
       <svg class="dado" hidden viewBox="-60 -70 120 140" aria-hidden="true">
         <ellipse cx="3" cy="62" rx="48" ry="9" fill="rgba(0,0,0,.18)"/>
         <g>
