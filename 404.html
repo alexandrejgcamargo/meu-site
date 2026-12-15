@@ -26,7 +26,7 @@
   .in{padding:26px 26px 30px}
   .dado{display:block;width:96px;height:auto;margin:0 auto 14px}
   .dado[hidden]{display:none}
-  .peao{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);display:block;width:min(100%,300px);height:auto;margin:-6px auto 10px;filter:drop-shadow(0 6px 8px rgba(26,26,26,.18))}
+  .peao{display:block;width:min(100%,250px);height:auto;margin:-6px auto 10px;filter:drop-shadow(0 6px 8px rgba(26,26,26,.18))}
   @media (prefers-reduced-motion:no-preference){ .peao{animation:tomba .9s cubic-bezier(.3,1.4,.5,1) both} @keyframes tomba{from{transform:translateY(-14px) rotate(-6deg);opacity:0}to{transform:none;opacity:1}} }
   h1{font-size:clamp(1.5rem,5vw,2rem);margin:0 0 8px;line-height:1.2}
   h1 i{color:var(--bordo)}
@@ -53,7 +53,7 @@
   <main class="carta" aria-labelledby="t">
     <div class="band"><span>Carta de azar</span><span>Erro 404</span></div>
     <div class="in">
-      <img class="peao" src="/peao-caido.webp" alt="" width="520" height="358" decoding="async" onerror="this.remove();document.querySelector('.dado').hidden=false">
+      <img class="peao" src="/peao-caido.webp" alt="" width="560" height="560" decoding="async" onerror="this.remove();document.querySelector('.dado').hidden=false">
       <svg class="dado" hidden viewBox="-60 -70 120 140" aria-hidden="true">
         <ellipse cx="3" cy="62" rx="48" ry="9" fill="rgba(0,0,0,.18)"/>
         <g>
