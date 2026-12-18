@@ -832,6 +832,7 @@
   footer{flex-direction:column;align-items:flex-start;gap:var(--s3)}
   footer p{margin:0;max-width:62ch;line-height:1.55}
   .rod-priv{font-style:normal;color:rgba(243,233,210,.78)}
+  .rod-priv a{color:inherit;text-decoration:underline;text-underline-offset:2px}
   .rod-bonus a{color:var(--gold-2);border-bottom-color:rgba(226,185,78,.6);display:inline-block;padding:10px 0;margin:-10px 0}
 
   /* ===== salvar contato ===== */
@@ -1187,15 +1188,7 @@
           
         </div>
         
-<div class="destaques">
-          <span class="dq-rot">Destaques</span>
-          <ul>
-            <li>Substituo o Chefe da Assessoria de Participação Social e Diversidade do MPA em suas ausências.</li>
-            <li>Integrei a Coordenação Executiva da 4ª Conferência Nacional de Aquicultura e Pesca: 848 pessoas credenciadas, 27 unidades da federação e 127 prioridades nacionais.</li>
-            <li>De 2016 a 2026 no Tribunal de Justiça de São Paulo, com gestão de pessoas, de processos e de projetos e a digitalização do acervo.</li>
-          </ul>
-        </div>
-        <div class="pl-baixo">
+<div class="pl-baixo">
           <div class="meta"><span class="m">Brasília, DF</span><span class="m">EPPGG · 18ª turma</span></div>
           <div class="pl-acoes"><a class="cta" href="#c-1">Começar o jogo ▶</a><button class="cta cta-sec" id="btnRef" type="button" aria-haspopup="dialog" aria-controls="ref">Resumo em 1 min</button><button class="ler-link" id="btnLerTudo">ou ler tudo de uma vez</button></div>
         </div>
@@ -1595,7 +1588,7 @@
       <div class="replay-wrap"><button class="replay" id="btnReplay">Jogar de novo <span aria-hidden="true">↺</span></button></div>
       <footer>
         <div class="rod-selo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#seloAC"/></svg><span>© 2026 Alexandre Camargo · Brasília, DF<br>Atualizado em dezembro de 2026</span></div>
-        <p class="rod-priv">Este site não usa cookies, rastreadores nem ferramentas de análise de visitas. A peça que você escolhe fica guardada só no seu navegador.</p>
+        <p class="rod-priv">Este site não usa cookies nem rastreadores. As visitas são contadas de forma anônima pelo <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter</a>, sem identificar quem visita. A peça que você escolhe fica guardada só no seu navegador.</p>
         <p class="rod-bonus">Psiu: tirar 6 no dado vale uma carta bônus. <a href="#bonus" id="lkBonus">Ou espie direto.</a></p>
       </footer>
     </section>
@@ -2234,6 +2227,7 @@
       clearTimeout(hashT);
       hashT=setTimeout(function(){
         if(camada||document.body.classList.contains('ler-tudo')) return;
+        if(location.hash==='#toggle-goatcounter') return;   // deixa o contador ler o pedido de ignorar este navegador
         // fora das cartas, o endereco aponta a propria secao (#contato, #certificados...):
         // quem copia o link da barra manda a pessoa para o lugar certo
         var cartaCasa=/^c-\d$/.test(secAtual), raiz=(secAtual==='c-0'||secAtual==='c-0b');
@@ -3008,5 +3002,7 @@
   }
 })();
 </script>
+<!-- contagem anonima de visitas, sem cookies -->
+<script data-goatcounter="https://alecamargo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
